@@ -1,0 +1,253 @@
+{
+  "description": "1987年央视版《红楼梦》人物头像及公开来源",
+  "rights_notice": "影视剧照及原拼图的版权归原权利人所有。来源信息不代表已取得转载或商业使用授权。",
+  "portraits": [
+    {
+      "id": "baoyu",
+      "character": "贾宝玉",
+      "actor": "欧阳奋强",
+      "width": 331,
+      "height": 331,
+      "source_image_url": "https://imagepphcloud.thepaper.cn/pph/image/210/440/191.jpg",
+      "source_page_url": "https://m.thepaper.cn/newsDetail_forward_19416045",
+      "source_title": "87版《红楼梦》演员名单及人物造型对比图",
+      "source_publisher": "澎湃新闻·澎湃号·湃客 / DJ雅清",
+      "crop_box": [
+        6,
+        5,
+        337,
+        336
+      ],
+      "quadrant": "top-left",
+      "file": "images/portrait-baoyu.jpg"
+    },
+    {
+      "id": "daiyu",
+      "character": "林黛玉",
+      "actor": "陈晓旭",
+      "width": 331,
+      "height": 331,
+      "source_image_url": "https://imagepphcloud.thepaper.cn/pph/image/210/440/191.jpg",
+      "source_page_url": "https://m.thepaper.cn/newsDetail_forward_19416045",
+      "source_title": "87版《红楼梦》演员名单及人物造型对比图",
+      "source_publisher": "澎湃新闻·澎湃号·湃客 / DJ雅清",
+      "crop_box": [
+        343,
+        343,
+        674,
+        674
+      ],
+      "quadrant": "bottom-right",
+      "file": "images/portrait-daiyu.jpg"
+    },
+    {
+      "id": "baochai",
+      "character": "薛宝钗",
+      "actor": "张莉",
+      "width": 331,
+      "height": 331,
+      "source_image_url": "https://imagepphcloud.thepaper.cn/pph/image/210/440/195.jpg",
+      "source_page_url": "https://m.thepaper.cn/newsDetail_forward_19416045",
+      "source_title": "87版《红楼梦》演员名单及人物造型对比图",
+      "source_publisher": "澎湃新闻·澎湃号·湃客 / DJ雅清",
+      "crop_box": [
+        6,
+        5,
+        337,
+        336
+      ],
+      "quadrant": "top-left",
+      "file": "images/portrait-baochai.jpg"
+    },
+    {
+      "id": "xifeng",
+      "character": "王熙凤",
+      "actor": "邓婕",
+      "width": 331,
+      "height": 331,
+      "source_image_url": "https://imagepphcloud.thepaper.cn/pph/image/210/440/195.jpg",
+      "source_page_url": "https://m.thepaper.cn/newsDetail_forward_19416045",
+      "source_title": "87版《红楼梦》演员名单及人物造型对比图",
+      "source_publisher": "澎湃新闻·澎湃号·湃客 / DJ雅清",
+      "crop_box": [
+        343,
+        343,
+        674,
+        674
+      ],
+      "quadrant": "bottom-right",
+      "file": "images/portrait-xifeng.jpg"
+    },
+    {
+      "id": "yuanchun",
+      "character": "贾元春",
+      "actor": "成梅",
+      "width": 331,
+      "height": 331,
+      "source_image_url": "https://imagepphcloud.thepaper.cn/pph/image/210/440/199.jpg",
+      "source_page_url": "https://m.thepaper.cn/newsDetail_forward_19416045",
+      "source_title": "87版《红楼梦》演员名单及人物造型对比图",
+      "source_publisher": "澎湃新闻·澎湃号·湃客 / DJ雅清",
+      "crop_box": [
+        6,
+        5,
+        337,
+        336
+      ],
+      "quadrant": "top-left",
+      "file": "images/portrait-yuanchun.jpg"
+    },
+    {
+      "id": "tanchun",
+      "character": "贾探春",
+      "actor": "东方闻樱",
+      "width": 331,
+      "height": 331,
+      "source_image_url": "https://imagepphcloud.thepaper.cn/pph/image/210/440/201.jpg",
+      "source_page_url": "https://m.thepaper.cn/newsDetail_forward_19416045",
+      "source_title": "87版《红楼梦》演员名单及人物造型对比图",
+      "source_publisher": "澎湃新闻·澎湃号·湃客 / DJ雅清",
+      "crop_box": [
+        6,
+        5,
+        337,
+        336
+      ],
+      "quadrant": "top-left",
+      "file": "images/portrait-tanchun.jpg"
+    },
+    {
+      "id": "xichun",
+      "character": "贾惜春",
+      "actor": "胡泽红",
+      "width": 331,
+      "height": 331,
+      "source_image_url": "https://imagepphcloud.thepaper.cn/pph/image/210/440/201.jpg",
+      "source_page_url": "https://m.thepaper.cn/newsDetail_forward_19416045",
+      "source_title": "87版《红楼梦》演员名单及人物造型对比图",
+      "source_publisher": "澎湃新闻·澎湃号·湃客 / DJ雅清",
+      "crop_box": [
+        343,
+        343,
+        674,
+        674
+      ],
+      "quadrant": "bottom-right",
+      "file": "images/portrait-xichun.jpg"
+    },
+    {
+      "id": "xiangyun",
+      "character": "史湘云",
+      "actor": "郭霄珍",
+      "width": 331,
+      "height": 331,
+      "source_image_url": "https://imagepphcloud.thepaper.cn/pph/image/210/440/204.jpg",
+      "source_page_url": "https://m.thepaper.cn/newsDetail_forward_19416045",
+      "source_title": "87版《红楼梦》演员名单及人物造型对比图",
+      "source_publisher": "澎湃新闻·澎湃号·湃客 / DJ雅清",
+      "crop_box": [
+        6,
+        5,
+        337,
+        336
+      ],
+      "quadrant": "top-left",
+      "file": "images/portrait-xiangyun.jpg"
+    },
+    {
+      "id": "miaoyu",
+      "character": "妙玉",
+      "actor": "姬玉",
+      "width": 331,
+      "height": 331,
+      "source_image_url": "https://imagepphcloud.thepaper.cn/pph/image/210/440/204.jpg",
+      "source_page_url": "https://m.thepaper.cn/newsDetail_forward_19416045",
+      "source_title": "87版《红楼梦》演员名单及人物造型对比图",
+      "source_publisher": "澎湃新闻·澎湃号·湃客 / DJ雅清",
+      "crop_box": [
+        343,
+        343,
+        674,
+        674
+      ],
+      "quadrant": "bottom-right",
+      "file": "images/portrait-miaoyu.jpg"
+    },
+    {
+      "id": "keqing",
+      "character": "秦可卿",
+      "actor": "张蕾",
+      "width": 331,
+      "height": 331,
+      "source_image_url": "https://imagepphcloud.thepaper.cn/pph/image/210/440/206.jpg",
+      "source_page_url": "https://m.thepaper.cn/newsDetail_forward_19416045",
+      "source_title": "87版《红楼梦》演员名单及人物造型对比图",
+      "source_publisher": "澎湃新闻·澎湃号·湃客 / DJ雅清",
+      "crop_box": [
+        343,
+        343,
+        674,
+        674
+      ],
+      "quadrant": "bottom-right",
+      "file": "images/portrait-keqing.jpg"
+    },
+    {
+      "id": "xiren",
+      "character": "袭人",
+      "actor": "袁玫",
+      "width": 331,
+      "height": 331,
+      "source_image_url": "https://imagepphcloud.thepaper.cn/pph/image/210/440/210.jpg",
+      "source_page_url": "https://m.thepaper.cn/newsDetail_forward_19416045",
+      "source_title": "87版《红楼梦》演员名单及人物造型对比图",
+      "source_publisher": "澎湃新闻·澎湃号·湃客 / DJ雅清",
+      "crop_box": [
+        6,
+        5,
+        337,
+        336
+      ],
+      "quadrant": "top-left",
+      "file": "images/portrait-xiren.jpg"
+    },
+    {
+      "id": "qingwen",
+      "character": "晴雯",
+      "actor": "安雯",
+      "width": 331,
+      "height": 331,
+      "source_image_url": "https://imagepphcloud.thepaper.cn/pph/image/210/440/210.jpg",
+      "source_page_url": "https://m.thepaper.cn/newsDetail_forward_19416045",
+      "source_title": "87版《红楼梦》演员名单及人物造型对比图",
+      "source_publisher": "澎湃新闻·澎湃号·湃客 / DJ雅清",
+      "crop_box": [
+        343,
+        343,
+        674,
+        674
+      ],
+      "quadrant": "bottom-right",
+      "file": "images/portrait-qingwen.jpg"
+    },
+    {
+      "id": "jiamu",
+      "character": "贾母",
+      "actor": "李婷",
+      "width": 331,
+      "height": 331,
+      "source_image_url": "https://imagepphcloud.thepaper.cn/pph/image/210/440/213.jpg",
+      "source_page_url": "https://m.thepaper.cn/newsDetail_forward_19416045",
+      "source_title": "87版《红楼梦》演员名单及人物造型对比图",
+      "source_publisher": "澎湃新闻·澎湃号·湃客 / DJ雅清",
+      "crop_box": [
+        6,
+        5,
+        337,
+        336
+      ],
+      "quadrant": "top-left",
+      "file": "images/portrait-jiamu.jpg"
+    }
+  ]
+}

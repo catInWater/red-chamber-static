@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>红楼 · 人物关系图谱</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header><div class="brand"><div class="seal">红楼</div><div><h1>红楼人物志</h1><small>A DREAM OF RED MANSIONS</small></div></div><div class="header-note">一座大观园，<span>千丝万缕人间事。</span></div><button class="btn" id="export">保存关系图 ↗</button></header>
+<div class="layout"><aside class="left"><div class="left-top"><h2 class="section-title">人物名录 <span id="rosterCount"></span></h2><div class="search-wrap"><span>⌕</span><input id="search" placeholder="搜索人物、别号或演员" aria-label="搜索人物、别号或演员"></div><select id="house" aria-label="筛选人物家族"><option value="all">全部家族与人物</option><option>贾府</option><option>林家</option><option>薛家</option><option>史家</option><option>王家</option><option>大观园</option><option>宁国府</option></select></div><nav class="roster" id="roster" aria-label="人物选择"></nav><div class="left-foot">以原著主要关系为线索<br>人物影像参考央视 1987 版《红楼梦》</div></aside>
+<main class="workspace"><div class="graph-header"><div class="eyebrow">THE WEB OF DESTINY · 金陵往事</div><div class="graph-title"><h2 id="graphTitle">大观园 · 众生相</h2><button id="showAll" class="btn active">纵览全图</button></div><div class="count" id="graphCount"></div><div class="toolbar"><div class="seg" role="group" aria-label="关系范围"><button data-depth="1" class="active">直接关系</button><button data-depth="2">二度关系</button></div><div class="filters" id="filters"></div></div></div><div class="stage" id="stage"><div class="watermark">红楼梦</div><svg id="graph" role="img" aria-label="红楼梦人物关系图，可点击人物查看关系"><defs id="defs"></defs><g id="viewport"><g id="edges"></g><g id="nodes"></g></g></svg><div class="tip">点击人物探寻关系 · 拖动节点 · 滚轮缩放</div></div><div class="graph-footer"><span id="status">情缘交织，世事如梦</span><div class="tools"><button id="zoomOut" title="缩小" aria-label="缩小">−</button><button id="zoomIn" title="放大" aria-label="放大">＋</button><button id="reset" title="重置视图" aria-label="重置视图">⌖</button><button id="play" title="暂停布局动画" aria-label="暂停布局动画">Ⅱ</button></div></div></main>
+<aside class="right" id="profile" aria-live="polite"></aside></div>
+<script src="assets/js/portraits.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script></body></html>
